@@ -5,7 +5,7 @@ import {createLead, distributeLeadOnMarketplace, assignLeadToSalesPartner} from 
 
 // CONFIGURE: your connection to leadtributor.cloud.
 const API_PARAMS = {
-    LEADTRIBUTOR_URL: process.env['LEADTRIBUTOR_URL'] || 'https://api.ci.leadtributor.cloud',
+    LEADTRIBUTOR_URL: process.env['LEADTRIBUTOR_URL'] || 'https://api.leadtributor.cloud',
     API_KEY: process.env['API_KEY'] || ''       // <-- Put your API_KEY here!
 }
 
