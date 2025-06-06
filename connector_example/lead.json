@@ -1,0 +1,42 @@
+{
+  "prospect": {
+    "fields": {
+      "Firstname": {
+        "type": "text:singleline:firstname",
+        "value": "John"
+      },
+      "Lastname": {
+        "type": "text:singleline:lastname",
+        "value": "Doe"
+      },
+      "Company": {
+        "type": "text:singleline:company",
+        "value": "Example Corp"
+      },
+      "Address": {
+        "type": "text:multiline:address",
+        "value": "1234 Elm Street\nSpringfield\nIL 62704, USA"
+      },
+      "Phone": {
+        "type": "text:singleline:phone",
+        "value": "+1 (555) 123-4567"
+      },
+      "Email": {
+        "type": "text:singleline:email",
+        "value": "john.doe@example.com"
+      }
+    }
+  },
+  "interest": {
+    "fields": {
+      "Type of Request": {
+        "type": "text:singleline",
+        "value": "Parts Inquiry"
+      },
+      "Customer Inquiry": {
+        "type": "text:multiline",
+        "value": "I need a replacement part for my paint spray gun."
+      }
+    }
+  }
+}
